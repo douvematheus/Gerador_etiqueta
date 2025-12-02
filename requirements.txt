@@ -1,0 +1,5 @@
+Flask
+python-docx
+python-barcode
+Pillow
+docx2pdf
